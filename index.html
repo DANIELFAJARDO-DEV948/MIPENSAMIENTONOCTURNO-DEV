@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Para Ti, Kendra ✨</title>
+    <!-- Fuentes minimalistas y románticas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio de fondo -->
+    <audio id="bg-music" src="lady.mp3" loop preload="auto"></audio>
+
+    <!-- Lienzo del cielo nocturno, constelaciones y estrellas fugaces -->
+    <canvas id="sky-canvas"></canvas>
+
+    <!-- Pantalla de inicio -->
+    <div id="intro-screen" class="overlay">
+        <div class="intro-content">
+            <p class="subtitle">Tengo algo que decirte...</p>
+            <button id="start-btn" class="glow-button">Para ti ✨</button>
+        </div>
+    </div>
+
+    <!-- Controles discretos superiores (Pausar música / Reiniciar texto) -->
+    <div id="controls" class="hidden">
+        <button id="music-toggle" class="icon-btn" aria-label="Pausar o reproducir música">🎵</button>
+        <button id="restart-btn" class="icon-btn" aria-label="Volver a leer">↺</button>
+    </div>
+
+    <!-- Contenedor de los créditos (Permite deslizar con el dedo) -->
+    <main id="credits-container" class="hidden">
+        <div id="credits-scroller">
+            <div class="spacer-start"></div>
+            
+            <div class="message-block">
+                <p class="title-text">Para Kendra</p>
+                <p class="small-note">ESTA HECHO CON TODO MI AMOR </p>
+            </div>
+
+            <div class="message-block">
+                <p>A veces me detengo a mirar el cielo y pienso en lo increíble que es coincidir contigo en este universo tan inmenso.</p>
+            </div>
+
+            <div class="message-block">
+                <p>A veces el mundo corre tan deprisa
+que no nos damos cuenta de cuánto necesitamos detenernos,
+respirar hondo
+y dejar que la noche haga su trabajo en silencio.
+Acostarse aquí y mirar hacia arriba
+tiene algo que ordena los pensamientos,
+calma el ruido de los días pesados
+y devuelve a su lugar aquello que de verdad importa.
+Hay personas que llegan como un suspiro suave
+y de pronto cambian el paisaje entero.
+No hacen falta grandes discursos ni luces artificiales
+cuando alguien tiene esa forma tan propia de iluminar lo cotidiano.
+Me gusta pensar en los detalles pequeños:
+en la manera en que miras cuando algo te sorprende,
+en cómo una conversación sencilla puede convertirse
+en el mejor recuerdo de toda la semana.
+Escena que repito en mi mente
+Cualquier momento en el que estás tranquila y sonríes
+El cielo está lleno de puntos diminutos
+que llevan siglos brillando a la distancia.
+Cada uno parece guardar una historia,
+un deseo o un instante que alguien quiso conservar.
+Si yo pudiera elegir una luz en medio de toda esta oscuridad,
+no sería la más lejana ni la más difícil de alcanzar,
+sino la que me recuerda que coincidir contigo
+ha sido uno de los regalos más bonitos de este tiempo</p>
+            </div>
+
+            <div class="message-block">
+                <p>A veces la vida se vuelve un poco incierta
+y los días traen cansancio o dudas,
+pero incluso en las noches más quietas
+hay algo que se queda firme y da paz.
+Ojalá esta página sea un pequeño refugio para ti,
+un rincón donde no tengas prisa,
+donde puedas mirar las estrellas un rato
+y sentir que todo está un poquito más en calma.
+Agradecimientos especiales
+A cada instante compartido y a lo que aún está por venir
+No sé qué nos depare el mañana,
+ni cuántos cielos más nos toque mirar por separado o juntos,
+pero sí sé que me alegra enormemente
+que formes parte de mi historia.
+Escrito y dedicado con cariño por
+DANIEL 
+Descansa bonito,MI KENDRA.</p>
+            </div>
+
+            <div class="message-block">
+                <p>Si miras hacia arriba entre las estrellas, verás que incluso el cielo sabe tu nombre...</p>
+            </div>
+
+            <div class="message-block">
+                <p class="highlight">Gracias por existir y por hacer mis días mucho más bonitos.</p>
+                <p class="signature">Con mucho cariño ♥</p>
+            </div>
+
+            <div class="spacer-end"></div>
+        </div>
+    </main>
+
+    <!-- Paisaje inferior: Colina, pasto detallado y silueta de la joven -->
+    <div class="landscape">
+        <!-- Capa de pasto trasero (se genera dinámicamente para alta calidad) -->
+        <canvas id="grass-canvas"></canvas>
+        
+        <!-- Silueta artística de la joven recostada mirando las estrellas -->
+        <svg class="girl-silhouette" viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="silhouetteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#0d1326" />
+                    <stop offset="100%" stop-color="#040710" />
+                </linearGradient>
+            </defs>
+            <!-- Colina suave -->
+            
+            <!-- Silueta de la chica recostada apoyada en sus brazos mirando hacia arriba -->
+           
+        </svg>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
